@@ -1,35 +1,26 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="de">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>David Effert — Web- &amp; App-Entwicklung in der Eifel</title>
-<meta name="description" content="Individuelle Websites und Web-Apps für kleine Unternehmen, Selbstständige und Vereine. Von der Idee bis zur laufenden Betreuung — ohne Agenturpreise.">
-<link rel="canonical" href="https://effert-ds.com/" />
-<meta name="google-site-verification" content="xK4lx2XGMyFoQ-jmgoDGU3YJw0I6aLTniqxLlnse9I0" />
-
-<!-- Open Graph (Platzhalter, bitte anpassen) -->
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Webdesign für Ahrtal & Eifel | David Effert Digital Solutions</title>
+<meta name="description" content="Website-Relaunch für Handwerk und lokale Dienstleister im Ahrtal und in der Eifel. Persönlich entwickelt von David Effert.">
+<link rel="canonical" href="https://effert-ds.com/">
+<meta name="google-site-verification" content="xK4lx2XGMyFoQ-jmgoDGU3YJw0I6aLTniqxLlnse9I0">
 <meta property="og:type" content="website">
-<meta property="og:title" content="David Effert — Web- & App-Entwicklung in der Eifel">
-<meta property="og:description" content="Individuelle Websites und Web-Apps für kleine Unternehmen, Selbstständige und Vereine. Von der Idee bis zur laufenden Betreuung.">
-<meta property="og:url" content="https://www.david-effert.de">
-<meta property="og:image" content="https://www.david-effert.de/assets/og-image.jpg">
+<meta property="og:title" content="Webdesign für Ahrtal & Eifel | David Effert Digital Solutions">
+<meta property="og:description" content="Website-Relaunch für Handwerk und lokale Dienstleister im Ahrtal und in der Eifel. Persönlich entwickelt von David Effert.">
+<meta property="og:url" content="https://effert-ds.com/">
+<meta property="og:image" content="https://effert-ds.com/assets/img/ich.jpg">
 <meta property="og:locale" content="de_DE">
 <meta name="twitter:card" content="summary_large_image">
-
 <link rel="icon" href="favicon.png" type="image/png">
-<meta name="theme-color" content="#F2F5EE">
-
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" media="print" onload="this.media='all'">
-<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap"></noscript>
-
-<link rel="stylesheet" href="styles.css">
+<meta name="theme-color" content="#f8f6f1">
+<link rel="stylesheet" href="style.css">
 <script>
   window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };
 </script>
 <script defer src="/_vercel/insights/script.js"></script>
+<script defer src="app.js"></script>
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -38,10 +29,7 @@
   "image": "https://effert-ds.com/assets/img/logo.png",
   "url": "https://effert-ds.com",
   "email": "hallo@effert-ds.com",
-  "founder": {
-    "@type": "Person",
-    "name": "David Effert"
-  },
+  "founder": { "@type": "Person", "name": "David Effert" },
   "address": {
     "@type": "PostalAddress",
     "streetAddress": "Römerstr. 16",
@@ -49,351 +37,83 @@
     "addressLocality": "Schuld",
     "addressCountry": "DE"
   },
-  "areaServed": [
-    "Adenau",
-    "Bad Neuenahr-Ahrweiler",
-    "Mayen",
-    "Kelberg",
-    "Nürburg",
-    "Landkreis Ahrweiler",
-    "Landkreis Vulkaneifel"
-  ],
+  "areaServed": ["Adenau", "Bad Neuenahr-Ahrweiler", "Mayen", "Kelberg", "Nürburg", "Landkreis Ahrweiler", "Landkreis Vulkaneifel"],
   "priceRange": "€€",
   "makesOffer": [
-    {
-      "@type": "Offer",
-      "itemOffered": {
-        "@type": "Service",
-        "name": "Websites"
-      }
-    },
-    {
-      "@type": "Offer",
-      "itemOffered": {
-        "@type": "Service",
-        "name": "Web-Apps"
-      }
-    },
-    {
-      "@type": "Offer",
-      "itemOffered": {
-        "@type": "Service",
-        "name": "Wartung & Pflege"
-      }
-    },
-    {
-      "@type": "Offer",
-      "itemOffered": {
-        "@type": "Service",
-        "name": "Visuals & Bildwelten"
-      }
-    },
-    {
-      "@type": "Offer",
-      "itemOffered": {
-        "@type": "Service",
-        "name": "Personalisierte Songs"
-      }
-    }
+    { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Onepager" }, "price": "599", "priceCurrency": "EUR" },
+    { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Website & Relaunch" }, "price": "1290", "priceCurrency": "EUR" },
+    { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Wartung & Pflege" } },
+    { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Web-Apps" }, "price": "1990", "priceCurrency": "EUR" },
+    { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "KI-Visuals" } },
+    { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Persönliche Songs" } }
   ]
 }
 </script>
 </head>
 <body>
-
-<a class="skip-link" href="#hauptinhalt">Zum Inhalt springen</a>
-
-<header class="site-header">
-  <div class="wrap header-inner">
-    <a href="#" class="logo">
-      <span class="logo-mark"><img src="assets/img/logo.png" alt="David Effert Digital Solutions Logo" width="320" height="320"></span>
-      <span class="logo-text">
-        <span class="logo-name">David Effert</span>
-        <span class="logo-tagline">Digital Solutions</span>
-      </span>
-    </a>
-    <nav class="main-nav" id="main-nav" aria-label="Hauptnavigation">
-      <a href="#leistungen">Leistungen</a>
-      <a href="#kreativ">Visuals & Songs</a>
-      <a href="#referenzen">Referenzen</a>
-      <a href="#ueber-mich">Über mich</a>
-      <a href="#kontakt">Kontakt</a>
-    </nav>
-    <button type="button" class="nav-toggle" id="nav-toggle" aria-label="Menü öffnen" aria-expanded="false" aria-controls="main-nav">
-      <svg class="nav-toggle-icon icon-burger" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
-      <svg class="nav-toggle-icon icon-close" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><line x1="6" y1="6" x2="18" y2="18"/><line x1="18" y1="6" x2="6" y2="18"/></svg>
-    </button>
-  </div>
-</header>
-
-<main id="hauptinhalt">
-
-  <!-- HERO -->
-  <section class="hero">
-    <div class="wrap">
-      <p class="eyebrow">Web- &amp; App-Entwicklung aus der Eifel.</p>
-      <h1 class="hero-headline">
-        Websites und Apps,<br>
-        die für dein Unternehmen arbeiten.
-      </h1>
-      <p class="hero-typer-line" aria-hidden="true"><span id="cursor-typer"></span></p>
-      <p class="visually-hidden">Websites. Web-Apps. Saubere Übergabe.</p>
-      <p class="hero-subline">Individuelle Entwicklung für kleine Unternehmen, Selbstständige und Vereine – von der Idee bis zum fertigen Produkt. Direkt, persönlich und ohne unnötige Umwege.</p>
-      <a href="#kontakt" class="btn btn-primary">Projekt anfragen</a>
-      <p class="hero-footnote">Persönlich entwickelt. Direkt betreut. Ohne Agentur-Umwege.</p>
-    </div>
-  </section>
-
-  <!-- LEISTUNGEN -->
-  <section class="section" id="leistungen">
-    <div class="wrap">
-      <h2 class="eyebrow">Leistungen</h2>
-      <ul class="service-list">
-        <li class="service-item">
-          <h3 class="service-title">Websites</h3>
-          <p class="service-desc">Individuelles Design, bis zu 5 Seiten, responsive für alle Geräte, technische SEO-Grundoptimierung, SSL &amp; Deployment inklusive.</p>
-        </li>
-        <li class="service-item">
-          <h3 class="service-title">Wartung &amp; Pflege</h3>
-          <p class="service-desc">Managed Hosting, laufende technische Betreuung, Monitoring und kleine Änderungen im Monat – damit du dich um dein Geschäft kümmerst, nicht um deine Website.</p>
-        </li>
-        <li class="service-item">
-          <h3 class="service-title">Web-Apps</h3>
-          <p class="service-desc">Individuelle Funktionen wie Terminbuchung, Kundenbereich oder eigene Tools – von der ersten Idee bis zur laufenden App.</p>
-        </li>
-      </ul>
-    </div>
-  </section>
-
-  <!-- KREATIV-ANGEBOTE -->
-  <section class="section" id="kreativ">
-    <div class="wrap">
-      <h2 class="eyebrow">Visuals & Songs</h2>
-      <p class="kreativ-intro">Neben Websites und Apps entstehen bei mir auch individuelle KI-gestützte Visuals und Songs – für Unternehmen genauso wie für persönliche Anlässe.</p>
-
-      <div class="kreativ-block">
-        <h3 class="kreativ-block-title">Visuals &amp; Bildwelten</h3>
-        <p class="kreativ-block-desc">KI-gestützte Bildbearbeitung und Bildgenerierung für Website, Social Media oder Kampagnen. Einzelbilder, Serien oder kleine Bildwelten – schnell, flexibel und individuell umgesetzt.</p>
-        <div class="visuals-grid visuals-grid--teaser">
-          <button type="button" class="visual-thumb" data-lightbox-src="assets/img/kreativ-visual-1.jpg" aria-label="Visual-Beispiel 1 vergrößert anzeigen">
-            <picture>
-              <source srcset="assets/img/kreativ-visual-1.webp" type="image/webp">
-              <img src="assets/img/kreativ-visual-1.jpg" alt="Album-Cover „Become the Monster“ mit zerbrochenem Spiegel und Textzeilen im dunklen Horror-Stil" loading="lazy" width="1254" height="1254">
-            </picture>
-          </button>
-          <button type="button" class="visual-thumb" data-lightbox-src="assets/img/kreativ-visual-2.jpg" data-ai-generated="true" aria-label="Visual-Beispiel 2 vergrößert anzeigen">
-            <picture>
-              <source srcset="assets/img/kreativ-visual-2.webp" type="image/webp">
-              <img src="assets/img/kreativ-visual-2.jpg" alt="KI-generiertes Porträt eines Mannes mit Bart, fotorealistisch" loading="lazy" width="788" height="1400">
-            </picture>
-            <span class="visual-badge" aria-hidden="true">KI-generiert</span>
-          </button>
-          <button type="button" class="visual-thumb" data-lightbox-src="assets/img/kreativ-visual-3.jpg" data-ai-generated="true" aria-label="Visual-Beispiel 3 vergrößert anzeigen">
-            <picture>
-              <source srcset="assets/img/kreativ-visual-3.webp" type="image/webp">
-              <img src="assets/img/kreativ-visual-3.jpg" alt="KI-generiertes Bild eines modernen Arbeitsplatzes mit Laptop und Monitor, die Website-Designs zeigen, fotorealistisch" loading="lazy" width="1400" height="788">
-            </picture>
-            <span class="visual-badge" aria-hidden="true">KI-generiert</span>
-          </button>
-        </div>
-        <p class="kreativ-block-more"><a href="kreativ/visuals.html" class="reference-link">Alle Visuals ansehen →</a></p>
-      </div>
-
-      <div class="kreativ-block">
-        <h3 class="kreativ-block-title">Personalisierte Songs</h3>
-        <p class="kreativ-block-desc">Individuelle Songs für Geburtstag, Hochzeit oder Jubiläum – oder als Marken- bzw. Firmensong für Unternehmen. Mit persönlichen Inhalten statt Standard-Textbausteinen. Verfügbar in Basic-, Personal- und Premium-Umfang.</p>
-        <ul class="songs-list">
-          <li class="song-item">
-            <p class="song-title">ArtistUP – Norex</p>
-            <audio class="song-player" controls preload="none" src="assets/audio/kreativ-song-artistup-norex.mp3"></audio>
-          </li>
-        </ul>
-        <p class="kreativ-block-more"><a href="kreativ/songs.html" class="reference-link">Alle Songs anhören →</a></p>
-      </div>
-
-      <p class="kreativ-ki-note"><a href="hinweis-ki.html">Hinweis zu KI-Inhalten →</a></p>
-    </div>
-  </section>
-
-  <!-- ABLAUF -->
-  <section class="section" id="ablauf">
-    <div class="wrap">
-      <h2 class="eyebrow">Ablauf</h2>
-      <ol class="process-list">
-        <li class="process-item">
-          <span class="process-num">01</span>
-          <div>
-            <h3 class="process-title">Erstgespräch</h3>
-            <p class="process-desc">Wir klären Ziel, Umfang und Budget.</p>
-          </div>
-        </li>
-        <li class="process-item">
-          <span class="process-num">02</span>
-          <div>
-            <h3 class="process-title">Konzept &amp; Design</h3>
-            <p class="process-desc">Du bekommst einen Entwurf, abgestimmt auf dein Unternehmen.</p>
-          </div>
-        </li>
-        <li class="process-item">
-          <span class="process-num">03</span>
-          <div>
-            <h3 class="process-title">Umsetzung</h3>
-            <p class="process-desc">Ich baue die Seite, du gibst Feedback in bis zu 2 Korrekturschleifen.</p>
-          </div>
-        </li>
-        <li class="process-item">
-          <span class="process-num">04</span>
-          <div>
-            <h3 class="process-title">Übergabe &amp; Betreuung</h3>
-            <p class="process-desc">Live-Schaltung, optional laufende Pflege danach.</p>
-          </div>
-        </li>
-      </ol>
-    </div>
-  </section>
-
-  <!-- PREISE -->
-  <section class="section section-preise" id="preise">
-    <div class="wrap">
-      <h2 class="eyebrow">Preise</h2>
-      <div class="price-lines">
-        <p class="price-teaser">Websites ab 1.290&nbsp;€</p>
-        <p class="price-sub">Wartung optional ab 59&nbsp;€ / Monat</p>
-        <p class="price-sub">Web-Apps individuell ab 1.990&nbsp;€</p>
-        <p class="price-sub">Visuals &amp; Bildwelten ab 49&nbsp;€</p>
-        <p class="price-sub">Personalisierte Songs ab 79&nbsp;€</p>
-      </div>
-      <p class="price-text">Der genaue Preis hängt vom Umfang ab. Nach einem kurzen Gespräch bekommst du ein konkretes Angebot.</p>
-      <a href="#kontakt" class="btn btn-outline">Preis anfragen</a>
-    </div>
-  </section>
-
-  <!-- REFERENZEN -->
-  <section class="section" id="referenzen">
-    <div class="wrap">
-      <h2 class="eyebrow">Referenzen</h2>
-
-      <div class="reference-teaser-grid">
-        <article class="reference-teaser-card">
-          <a href="referenzen/artistup.html" class="reference-teaser-img-link">
-            <picture>
-              <source srcset="assets/img/ref-artistup-1.webp" type="image/webp">
-              <img class="reference-teaser-img reference-teaser-img--top" src="assets/img/ref-artistup-1.jpg" alt="ArtistUP App-Screenshot" loading="lazy" width="900" height="1809">
-            </picture>
-          </a>
-          <div class="reference-teaser-body">
-            <h3 class="reference-teaser-title">ArtistUP</h3>
-            <p class="reference-teaser-desc">Swipe-basierte Musik-Discovery-App – Artists laden Tracks hoch, Hörer geben strukturiertes Feedback.</p>
-            <a href="referenzen/artistup.html" class="reference-link">Mehr erfahren →</a>
-          </div>
-        </article>
-
-        <article class="reference-teaser-card">
-          <a href="referenzen/marius-althof-filmproduktion.html" class="reference-teaser-img-link">
-            <picture>
-              <source srcset="assets/img/ref-mafilm-1.webp" type="image/webp">
-              <img class="reference-teaser-img" src="assets/img/ref-mafilm-1.jpg" alt="Marius Althof Filmproduktion Website-Ausschnitt" loading="lazy" width="2000" height="811">
-            </picture>
-          </a>
-          <div class="reference-teaser-body">
-            <h3 class="reference-teaser-title">Marius Althof Filmproduktion</h3>
-            <p class="reference-teaser-desc">Kompletter Website-Neubau für einen Filmproduzenten mit Fokus auf aktuelles Video-Portfolio.</p>
-            <a href="referenzen/marius-althof-filmproduktion.html" class="reference-link">Mehr erfahren →</a>
-          </div>
-        </article>
-
-        <article class="reference-teaser-card">
-          <a href="referenzen/lions-adenau.html" class="reference-teaser-img-link">
-            <picture>
-              <source srcset="assets/img/ref-lions-1.webp" type="image/webp">
-              <img class="reference-teaser-img reference-teaser-img--upper" src="assets/img/ref-lions-1.jpg" alt="Lions Adenau App-Screenshot" loading="lazy" width="1000" height="1767">
-            </picture>
-          </a>
-          <div class="reference-teaser-body">
-            <h3 class="reference-teaser-title">Lions Adenau</h3>
-            <p class="reference-teaser-desc">Eigene Vereins-App für Kalender, Fahrgemeinschaften und Trainings-Zu-/Absagen.</p>
-            <a href="referenzen/lions-adenau.html" class="reference-link">Mehr erfahren →</a>
-          </div>
-        </article>
-
-        <article class="reference-teaser-card">
-          <a href="referenzen/the-error-divine.html" class="reference-teaser-img-link">
-            <picture>
-              <source srcset="assets/img/ref-errordivine-1.webp" type="image/webp">
-              <img class="reference-teaser-img" src="assets/img/ref-errordivine-1.jpg" alt="The Error Divine Album-Cover" loading="lazy" width="720" height="1280">
-            </picture>
-          </a>
-          <div class="reference-teaser-body">
-            <h3 class="reference-teaser-title">The Error Divine</h3>
-            <p class="reference-teaser-desc">Mein musikalisches Nebenprojekt – eine digitale Metalcore-Band als erster Testkünstler auf ArtistUP.</p>
-            <a href="referenzen/the-error-divine.html" class="reference-link">Mehr erfahren →</a>
-          </div>
-        </article>
-      </div>
-    </div>
-  </section>
-
-  <!-- UEBER MICH -->
-  <section class="section" id="ueber-mich">
-    <div class="wrap">
-      <h2 class="eyebrow">Über mich</h2>
-      <div class="about-grid">
-        <figure class="about-photo">
-          <picture>
-            <source srcset="assets/img/ich.webp" type="image/webp">
-            <img src="assets/img/ich.jpg" alt="David Effert an einem Bachlauf in der Eifel" loading="lazy" width="1000" height="1500">
-          </picture>
-        </figure>
-        <div class="about-text-col">
-          <p class="about-text">Ich bin David, komme aus der Eifel und entwickle Websites und Apps am liebsten selbst – von der ersten Idee bis zu dem Punkt, an dem alles zuverlässig läuft.</p>
-          <p class="about-text">Mit <a href="https://artistup.app" target="_blank" rel="noopener">ArtistUP</a> ist dabei auch mein eigenes größeres Projekt entstanden: eine Musik-App, die ich von Grund auf entwickelt habe. Und wenn ich gerade nicht am Rechner sitze, verbringe ich meine Zeit lieber mit der Familie, auf dem Rad, mit einem guten Buch oder beim Basketball bei den Lions Adenau.</p>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- KONTAKT -->
-  <section class="section" id="kontakt">
-    <div class="wrap">
-      <h2 class="eyebrow">Kontakt</h2>
-      <h3 class="kontakt-headline">Lass uns reden.</h3>
-      <p class="kontakt-text">Schreib mir kurz, worum es geht – ich melde mich in der Regel innerhalb von 1-2 Werktagen.</p>
-      <div class="kontakt-cta-wrap">
-        <a href="#" class="btn btn-primary" id="kontakt-cta-mailto">Unverbindlich anfragen</a>
-      </div>
-      <div class="kontakt-email-row">
-        <a href="#" class="kontakt-email" id="kontakt-mailto"></a>
-        <button type="button" class="copy-email-btn" id="copy-email-btn" aria-label="E-Mail-Adresse kopieren">
-          <svg class="copy-icon" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15H4a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v1"/></svg>
-          <svg class="check-icon" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
-          <span class="copy-btn-label">Kopieren</span>
-        </button>
-      </div>
-      <p class="kontakt-location">Eifel, Rheinland-Pfalz</p>
-    </div>
-  </section>
-
-</main>
-
-<footer class="site-footer">
-  <div class="wrap footer-inner">
-    <p>&copy; <span id="jahr">2026</span> David Effert Digital Solutions</p>
-    <nav class="footer-nav" aria-label="Rechtliches">
-      <a href="impressum.html">Impressum</a>
-      <a href="datenschutz.html">Datenschutz</a>
-      <a href="hinweis-ki.html">Hinweis zu KI-Inhalten</a>
-    </nav>
-  </div>
-</footer>
-
-<div class="lightbox" id="lightbox" hidden>
-  <button type="button" class="lightbox-close" id="lightbox-close" aria-label="Vergrößerte Ansicht schließen">
-    <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="6" y1="6" x2="18" y2="18"/><line x1="18" y1="6" x2="6" y2="18"/></svg>
-  </button>
-  <img class="lightbox-img" id="lightbox-img" src="" alt="">
-  <span class="lightbox-badge" id="lightbox-badge" hidden>KI-generiert</span>
+<a class="skip" href="#main">Zum Inhalt</a>
+<header><div class="wrap nav">
+<a class="brand" href="#" aria-label="David Effert Digital Solutions, Startseite"><span class="monogram">DE<span>.</span></span><span>David Effert<small>Digital Solutions</small></span></a>
+<nav aria-label="Hauptnavigation"><a href="#website">Websites</a><a href="#projekte">Projekte</a><a href="#webapps">Web-Apps</a><a href="#kreativ">Kreativangebote</a></nav>
+<a class="btn mini" href="#kontakt">Website-Check</a>
+</div></header>
+<main id="main">
+<section class="hero wrap" aria-labelledby="headline">
+<div class="intro"><p class="label"><span></span> WEBDESIGN FÜR AHRTAL & EIFEL</p>
+<h1 id="headline">Eine Website,<br><em>die zu deinem Betrieb passt</em></h1>
+<p class="lead">Ich baue und erneuere Websites für Handwerksbetriebe und lokale Dienstleister. Auf deiner Seite sollen Kunden auch am Handy schnell sehen, was du anbietest und wie sie dich erreichen.</p>
+<div class="actions"><a class="btn" href="#kontakt">15-Minuten-Website-Check</a><a class="plain" href="#projekte">Projekte ansehen</a></div>
+<p class="micro">Direkt mit David · Onepager ab 599 € · Pflege optional</p></div>
+<div class="scene" role="img" aria-label="Fiktives Website-Beispiel eines Handwerksbetriebs: Desktop- und Handy-Ansicht">
+<div class="scene-title"><b>Eine Website für einen Handwerksbetrieb</b><span>DESIGNBEISPIEL</span></div>
+<div class="desktop mock"><div class="dots"><i></i><i></i><i></i><span>BEISPIEL-WEBSITE</span></div><div class="mocktop"><b>WERKSTATT<span> / </span>EIFEL</b><span>Leistungen &nbsp; Kontakt</span></div><div class="mockbody"><div class="mockgrid"></div><small>HANDWERK AUS DER REGION</small><strong>Holz nach<br>Maß.</strong><p>Einbauten, Möbel und Innenausbau.</p><span class="mockbtn">Projekt anfragen</span></div><div class="mockfoot">Möbelbau <span>Innenausbau</span> Unikate</div></div>
+<div class="phone mock"><div class="speaker"></div><div class="mocktop"><b>WERKSTATT<span> / </span>EIFEL</b></div><div class="mockbody"><small>HANDWERK AUS DER REGION</small><strong>Holz nach<br>Maß.</strong><p>Einbauten und Möbel.</p><span class="mockbtn">Projekt anfragen</span></div><div class="mockfoot">Leistungen ansehen</div></div>
+</div></section>
+<div class="proof"><div class="wrap"><span><b>Direkter Kontakt</b> Du sprichst mit mir.</span><span><b>Fürs Handy gebaut</b> Leistungen und Kontakt sind leicht zu finden.</span><span><b>Übergabe und Pflege</b> Auf Wunsch betreue ich deine Website weiter.</span></div></div>
+<section class="section wrap offer" id="website">
+<div><p class="label">DAS HAUPTANGEBOT</p><h2>Eine neue Website oder ein Relaunch</h2><p class="lead">Ob du zum ersten Mal eine Website brauchst oder deine bestehende erneuern willst: Wir klären zuerst, was deine Kunden dort suchen und wie sie dich erreichen.</p><ol class="steps"><li><b>Erstgespräch:</b> Wir sprechen über dein Angebot und schauen uns deine bisherige Website an, falls du schon eine hast.</li><li><b>Entwurf:</b> Du siehst den Aufbau, bevor ich die Website fertigstelle.</li><li><b>Liveschaltung:</b> Nach deinem Feedback stelle ich die Website online und übergebe sie dir.</li></ol><p class="small">Pflege optional ab 59 € im Monat.</p></div>
+<div class="packages">
+<div class="offerbox starter"><p class="label">ONEPAGER</p><p class="price">ab 599 <span>€</span></p><p>Für Betriebe, die ihre Leistungen und Kontaktdaten auf einer Seite zeigen möchten.</p><ul><li>Eine Inhaltsseite mit Leistungen und Kontakt</li><li>Mobiloptimiertes Design mit gelieferten Texten und Bildern</li><li>Eine Korrekturschleife und Liveschaltung</li></ul><p class="small">Zusätzliche Texte, Unterseiten und Sonderfunktionen nach Angebot.</p><a class="btn" href="#kontakt" data-topic="Onepager">Onepager anfragen</a></div>
+<div class="offerbox"><p class="label">WEBSITE & RELAUNCH</p><p class="price">ab 1.290 <span>€</span></p><p>Nach dem Erstgespräch bekommst du ein Angebot mit dem verbindlichen einmaligen Preis.</p><ul><li>Individuelles Design für bis zu 5 Seiten</li><li>Optimiert für Handy, Tablet und Desktop</li><li>Technische Grundlagen für Suchmaschinen</li><li>SSL, Liveschaltung und Übergabe</li><li>Bis zu 2 Korrekturschleifen</li></ul><p class="small">Vor dem Start klären wir, welche Texte und Fotos du schon hast und wer die fehlenden Inhalte erstellt.</p><a class="btn" href="#kontakt">Website-Check anfragen</a></div></div>
+</section>
+<section class="section portfolio" id="projekte"><div class="wrap">
+<p class="label">AUSGEWÄHLTE ARBEITEN</p><h2>Ausgewählte Projekte</h2><p class="lead">Websites und Apps für Kunden und Vereine, dazu meine eigenen Projekte.</p>
+<div class="cards cards-two">
+<article><a class="cardimg film" href="referenzen/marius-althof-filmproduktion.html" tabindex="-1" aria-hidden="true"><picture><source srcset="assets/img/ref-mafilm-1.webp" type="image/webp"><img src="assets/img/ref-mafilm-1.jpg" alt="" loading="lazy" width="2000" height="811"></picture></a><div class="cardcopy"><p class="tag">WEBSITE · IN UMSETZUNG</p><h3>Marius Althof Filmproduktion</h3><p>Das neue Portfolio zeigt eine Auswahl seiner Filme statt des gesamten Archivs.</p><a class="plain" href="referenzen/marius-althof-filmproduktion.html">Projekt ansehen</a></div></article>
+<article><a class="cardimg lions" href="referenzen/lions-adenau.html" tabindex="-1" aria-hidden="true"><picture><source srcset="assets/img/ref-lions-2.webp" type="image/webp"><img src="assets/img/ref-lions-2.jpg" alt="" loading="lazy" width="1000" height="1767"></picture></a><div class="cardcopy"><p class="tag">WEB-APP · IM VEREINSEINSATZ</p><h3>Lions Adenau</h3><p>In der App finden die Teams ihren Trainingskalender, können zu- oder absagen und Fahrgemeinschaften organisieren.</p><a class="plain" href="referenzen/lions-adenau.html">Projekt ansehen</a></div></article>
 </div>
-
+<p class="label cards-label">EIGENE PROJEKTE</p>
+<div class="cards">
+<article><a class="cardimg artistup" href="referenzen/artistup.html" tabindex="-1" aria-hidden="true"><picture><source srcset="assets/img/ref-artistup-1.webp" type="image/webp"><img src="assets/img/ref-artistup-1.jpg" alt="" loading="lazy" width="900" height="1809"></picture></a><div class="cardcopy"><p class="tag">WEB-APP · EIGENES PRODUKT</p><h3>ArtistUP</h3><p>Eine Musik-Discovery-App: Artists laden Tracks hoch, Hörer geben per Swipe strukturiertes Feedback.</p><a class="plain" href="referenzen/artistup.html">Projekt ansehen</a></div></article>
+<article class="tief"><a class="cardimg letters" href="https://tiefenwacht.com" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><span>Die Chroniken der</span><strong>Tiefenwacht</strong><i></i></a><div class="cardcopy"><p class="tag">WEBSITE · REFERENZ</p><h3>Tiefenwacht</h3><p>Die Website stellt das Fantasy-Buch vor und führt zur Leseprobe und zu den aktuellen Geschichten.</p><a class="plain" href="https://tiefenwacht.com" target="_blank" rel="noopener">tiefenwacht.com</a></div></article>
+<article><a class="cardimg errordivine" href="https://theerrordivine.com" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><picture><source srcset="assets/img/ref-errordivine-1.webp" type="image/webp"><img src="assets/img/ref-errordivine-1.jpg" alt="" loading="lazy" width="720" height="1280"></picture></a><div class="cardcopy"><p class="tag">WEBSITE · MUSIKPROJEKT</p><h3>The Error Divine</h3><p>Mein musikalisches Nebenprojekt: eine digitale Metalcore-Band und der erste Testkünstler auf ArtistUP.</p><a class="plain" href="https://theerrordivine.com" target="_blank" rel="noopener">theerrordivine.com</a></div></article>
+</div></div></section>
+<section class="section wrap app" id="webapps">
+<div><p class="label">WEB-APPS · AB 1.990 €</p><h2>Web-Apps für deinen Arbeitsalltag</h2><p class="lead">Wenn dein Team für dieselbe Aufgabe Excel, Chats und Papier braucht, kann eine Web-App die Informationen an einem Ort sammeln. Wir fangen mit einer Aufgabe an, die euch im Alltag Zeit kostet.</p><a class="plain" href="#kontakt" data-topic="Web-App / Prototyp">Web-App besprechen</a><p class="small">Wenn du die Idee erst ausprobieren willst, kann ich einen klickbaren Prototyp bauen. Den Umfang und den Preis dafür besprechen wir separat.</p></div>
+<div class="appbox"><p class="tag">BEISPIEL · DIGITALE AUFTRAGSÜBERGABE</p><h3>Von unterwegs ins Büro</h3><ol><li><b>Erfassen</b><span>Dein Team fügt Fotos und Notizen am Handy zum Auftrag hinzu.</span></li><li><b>Übergeben</b><span>Im Büro sind Fotos und Notizen direkt beim Auftrag zu finden.</span></li><li><b>Nachverfolgen</b><span>Alle sehen, wie weit der Auftrag ist, ohne anrufen zu müssen.</span></li></ol><p class="small">So könnte die Übergabe aussehen. Die App ist ein Beispiel, kein fertiges Produkt.</p></div>
+</section>
+<section class="creative" id="kreativ"><div class="section wrap">
+<p class="label">KREATIVANGEBOTE</p><h2>KI-Visuals und persönliche Songs</h2><p class="lead">Du kannst beides einzeln buchen, für dein Unternehmen oder für einen privaten Anlass.</p>
+<div class="creatives">
+<article><div class="visualpair">
+<button type="button" class="visual-thumb" data-lightbox-src="assets/img/kreativ-visual-2.jpg" data-ai-generated="true" aria-label="KI-Visual 1 vergrößert anzeigen"><picture><source srcset="assets/img/kreativ-visual-2.webp" type="image/webp"><img src="assets/img/kreativ-visual-2.jpg" loading="lazy" alt="KI-generiertes Porträt eines Mannes mit Bart, fotorealistisch" width="788" height="1400"></picture><span class="visual-badge" aria-hidden="true">KI-generiert</span></button>
+<button type="button" class="visual-thumb" data-lightbox-src="assets/img/kreativ-visual-3.jpg" data-ai-generated="true" aria-label="KI-Visual 2 vergrößert anzeigen"><picture><source srcset="assets/img/kreativ-visual-3.webp" type="image/webp"><img src="assets/img/kreativ-visual-3.jpg" loading="lazy" alt="KI-generiertes Bild eines modernen Arbeitsplatzes mit Laptop und Monitor, die Website-Designs zeigen, fotorealistisch" width="1400" height="788"></picture><span class="visual-badge" aria-hidden="true">KI-generiert</span></button>
+</div><div class="crecopy"><p class="tag">AB 49 €</p><h3>KI-Visuals</h3><p>Einzelbilder oder zusammenhängende Bildserien für Websites, Kampagnen und Social Media.</p><div class="crelinks"><a class="plain" href="kreativ/visuals.html">Bildbeispiele ansehen</a><a class="plain" href="#kontakt" data-topic="KI-Visuals">Anfragen</a></div></div></article>
+<article><div class="sound" aria-hidden="true"><div class="wave"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div></div><div class="crecopy"><p class="tag">AB 79 €</p><h3>Persönliche Songs</h3><p>Ich mache aus deiner Geschichte einen Song für eine Hochzeit, einen Geburtstag oder ein Jubiläum. Ein Song für dein Unternehmen oder deine Marke ist ebenfalls möglich.</p><audio class="song-player" controls preload="none" src="assets/audio/kreativ-song-artistup-norex.mp3" aria-label="Hörbeispiel: ArtistUP – Norex"></audio><div class="crelinks"><a class="plain" href="kreativ/songs.html">Alle Hörbeispiele</a><a class="plain" href="#kontakt" data-topic="Persönlicher Song">Anfragen</a></div></div></article>
+</div>
+<p class="small ki-note"><a href="hinweis-ki.html">Hinweis zu KI-Inhalten</a></p>
+</div></section>
+<section class="about" id="david"><div class="wrap aboutgrid"><picture><source srcset="assets/img/ich.webp" type="image/webp"><img src="assets/img/ich.jpg" alt="David Effert an einem Bachlauf in der Eifel" loading="lazy" width="1000" height="1500"></picture><div><p class="label">DEIN ANSPRECHPARTNER</p><h2>Hi, ich bin David</h2><p class="lead">Ich komme aus der Eifel und baue Websites und Web-Apps. Du sprichst vom ersten Gespräch bis zur Übergabe direkt mit mir.</p><p>Mit <a href="https://artistup.app" target="_blank" rel="noopener">ArtistUP</a> habe ich meine eigene Musik-Discovery-App entwickelt. Bei den Lions Adenau spiele ich Basketball und habe ihre Vereins-App gebaut.</p></div></div></section>
+<section class="section wrap contact" id="kontakt">
+<div><p class="label">DER ERSTE SCHRITT</p><h2>Was soll deine<br>Website besser machen?</h2><p class="lead">Schick mir den Link zu deiner Website oder beschreib kurz, was du vorhast. In 15 Minuten schauen wir, ob sich ein Relaunch lohnt und was ich zuerst ändern würde.</p><p class="mailrow">Lieber direkt schreiben? <a href="#kontakt" id="kontakt-mailto">E-Mail an David</a> <button type="button" class="copy-email-btn" id="copy-email-btn" aria-label="E-Mail-Adresse kopieren"><span class="copy-btn-label">Kopieren</span></button></p><p class="small">Ich melde mich in der Regel innerhalb von 1–2 Werktagen.</p></div>
+<form id="inquiry" method="dialog"><h3>Website-Check anfragen</h3><div class="fields"><label>Dein Name<input name="name" autocomplete="name" required></label><label>Deine E-Mail<input name="email" type="email" autocomplete="email" required></label></div><label>Worum geht’s?<select name="topic"><option>Website-Relaunch</option><option>Onepager</option><option>Neue Website</option><option>Web-App / Prototyp</option><option>KI-Visuals</option><option>Persönlicher Song</option><option>Etwas anderes</option></select></label><label>Website oder kurze Beschreibung<textarea name="details" rows="3" placeholder="Was möchtest du verbessern?" required></textarea></label><button class="btn" type="submit">E-Mail-Entwurf öffnen</button><p class="small">Der Button öffnet dein E-Mail-Programm. Die Nachricht schickst du von dort selbst ab.</p><output id="result" aria-live="polite" hidden></output></form>
+</section>
+</main>
+<footer><div class="wrap foot"><div><b>David Effert Digital Solutions</b><p>Eifel · Rheinland-Pfalz · &copy; <span id="jahr">2026</span></p></div><div><a href="kreativ/visuals.html">Visuals</a><a href="kreativ/songs.html">Songs</a><a href="impressum.html">Impressum</a><a href="datenschutz.html">Datenschutz</a><a href="hinweis-ki.html">Hinweis zu KI-Inhalten</a></div></div></footer>
+<div class="lightbox" id="lightbox" hidden>
+<button type="button" class="lightbox-close" id="lightbox-close" aria-label="Vergrößerte Ansicht schließen"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="6" y1="6" x2="18" y2="18"/><line x1="18" y1="6" x2="6" y2="18"/></svg></button>
+<img class="lightbox-img" id="lightbox-img" src="" alt="">
+<span class="lightbox-badge" id="lightbox-badge" hidden>KI-generiert</span>
+</div>
 <script src="script.js"></script>
-</body>
-</html>
+</body></html>
