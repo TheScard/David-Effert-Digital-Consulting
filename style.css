@@ -26,6 +26,7 @@ a.cardimg.letters{display:grid}
 .ki-note{margin-top:1.4rem}
 .ki-note a{color:var(--dim)}
 .aboutgrid picture{display:block}
+.about img{height:auto}
 .mailrow{display:flex;flex-wrap:wrap;align-items:center;gap:.4rem .7rem}
 .mailrow a{font-weight:750}
 .copy-email-btn{font:inherit;font-size:.82rem;font-weight:700;color:var(--ink);background:transparent;border:1px solid #aeb8b6;border-radius:6px;padding:.3rem .65rem;cursor:pointer}
