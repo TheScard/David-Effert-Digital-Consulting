@@ -11,7 +11,7 @@
   var el = document.getElementById('cursor-typer');
   if (!el) return;
 
-  var phrases = ['Websites.', 'Web-Apps.', 'Visuals.', 'Songs.'];
+  var phrases = ['Websites.', 'Relaunches.', 'Web-Apps.', 'Visuals.', 'Songs.'];
   var reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
   if (reduceMotion) {

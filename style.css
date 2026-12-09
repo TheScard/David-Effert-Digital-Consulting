@@ -97,3 +97,14 @@ a.cardimg.letters{display:grid}
 .song-title{font-weight:750;margin:0 0 .7rem}
 .song-player{display:block;width:100%;height:40px}
 @media(max-width:560px){.reference-images,.reference-images--trio{grid-template-columns:1fr}.reference-images--trio picture:first-child{grid-row:auto}.case-study{grid-template-columns:1fr}.case-study dd{border-top:0;padding-top:0}}
+
+/* Logo und Schreibeffekt */
+.logo-mark{display:block;width:46px;height:46px;object-fit:contain;flex:none}
+.typer{font:600 clamp(1.05rem,1.6vw,1.3rem)/1.4 ui-monospace,SFMono-Regular,Consolas,monospace;color:var(--ink);min-height:1.4em;margin:-.4rem 0 1.3rem}
+.typer-prefix{color:var(--dim);font-weight:500}
+#cursor-typer{color:var(--rust)}
+#cursor-typer::after{content:"";display:inline-block;width:.5ch;height:1.05em;vertical-align:-.15em;border-right:2px solid var(--rust);margin-left:2px;animation:blink 1s step-end infinite}
+.visually-hidden{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+@keyframes blink{0%,100%{opacity:1}50%{opacity:0}}
+@media(max-width:560px){.logo-mark{width:38px;height:38px}.typer-prefix{display:block;font-size:.9rem}}
+@media(prefers-reduced-motion:reduce){#cursor-typer::after{animation:none}}
